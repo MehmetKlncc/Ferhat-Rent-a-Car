@@ -715,3 +715,13 @@ a {
   color: rgba(255, 255, 255, 0.9);
   font-weight: 500;
 }
+
+.contact-section-dark {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: var(--white);
+  padding: 85px 0;
+}
+
+.contact-section-dark h2 {
+  color: var(--white);
+}
