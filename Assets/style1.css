@@ -1,300 +1,306 @@
-
-.navbar-brand span {
-  font-size: 24px;
-  font-weight: 700;
-  color: #240a5e;
-}
-
-.custom_nav-container {
-  z-index: 99999;
-  padding: 15px 0;
-}
-
-.custom_nav-container .navbar-toggler {
-  outline: none;
-}
-
-.custom_nav-container .navbar-toggler .navbar-toggler-icon {
-  background-image: url(../images/menu.png);
-  background-size: 55px;
-}
-
-.user_option {
-  margin-left: auto;
-  margin-right: 95px;
-}
-
-.user_option a {
-  color: #fefdfc;
-  font-size: 16px;
-}
-
-/*end header section*/
-.slider_section .carousel {
-  position: unset;
-}
-
-.slider_section .slider_container {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-}
-
-.slider_section .slider_container .img-box {
-  -webkit-box-flex: 2.5;
-      -ms-flex: 2.5;
-          flex: 2.5;
-}
-
-.slider_section .slider_container .img-box img {
-  width: 100%;
-}
-
-.slider_section .slider_container .detail_container {
-  position: relative;
-  -webkit-box-flex: 1;
-      -ms-flex: 1;
-          flex: 1;
-  background-color: #240a5e;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-}
-
-.slider_section .slider_container .detail_container #carouselExampleControls {
-  width: 100%;
-}
-
-.slider_section .slider_container .detail_container .detail-box {
-  width: -webkit-fit-content;
-  width: -moz-fit-content;
-  width: fit-content;
-  margin: auto;
-}
-
-.slider_section .slider_container .detail_container .detail-box h1 {
-  font-family: "Open Sans",
- sans-serif;
-  text-transform: uppercase;
-  font-weight: bold;
-  color: #fefdfc;
-  font-size: 3.5rem;
-}
-
-.slider_section .slider_container .detail_container .detail-box a {
-  display: inline-block;
-  padding: 10px 45px;
-  background-color: #f22324;
-  color: #fefdfc;
-  border-radius: 0;
-  border: 1px solid #f22324;
-  text-transform: uppercase;
-  margin-top: 35px;
-}
-
-.slider_section .slider_container .detail_container .detail-box a:hover {
-  background-color: transparent;
-  color: #f22324;
+:root {
+  --primary-blue: #0779e4;
+  --carbook-blue: #1089ff;
+  --accent-green: #01d28e;
+  --deep-indigo: #1a1147;
+  --rent4u-purple: #240a5e;
+  --cta-red: #f22324;
+  --dark-navy: #0f172a;
+  --text-main: #364d59;
+  --text-muted: #7b8a97;
+  --bg-soft: #f6f8fb;
+  --white: #ffffff;
 }
 
 
-/* Araç kiralama formu */
-.trip-form {
-    background-color: #ffffff;
-    padding: 50px;
-    border-radius: 10px;
-    width: 40%;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-}
-
-/* Form satırı */
-.trip-form .row {
-    align-items: center;
-}
-
-/* Select ve input alanları */
-.trip-form .form-control,
-.trip-form .custom-select {
-    height: 69px;
-    border: 1px solid #ced4da;
-    border-radius: 5px;
-    font-size: 18px;
-    color: #495057;
-    background-color: #ffffff;
-    padding-left: 20px;
-    box-shadow: none;
-}
-
-/* Placeholder */
-.trip-form .form-control::placeholder {
-    color: #6c757d;
-    opacity: 1;
-}
-
-/* Select alanı */
-.trip-form select {
-    cursor: pointer;
-}
-
-/* Tarih alanı */
-.trip-form .form-control-wrap {
-    position: relative;
-    width: 100%;
-}
-
-.trip-form .datepicker {
-    width: 100%;
-    padding-right: 45px;
-}
-
-/* Takvim ikonu */
-.trip-form .icon-date_range {
-    position: absolute;
-    right: 15px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 22px;
-    color: #adb5bd;
-    pointer-events: none;
-}
-
-/* Search Now butonu */
-.trip-form .btn-primary {
-    width: 100%;
-    height: 72px;
-    background-color: #087bfa;
-    border: none;
-    border-radius: 5px;
-    font-size: 18px;
-    font-weight: 500;
-    color: white;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-/* Buton hover */
-.trip-form .btn-primary:hover {
-    background-color: #0069d9;
-}
-
-/* Input focus */
-.trip-form .form-control:focus,
-.trip-form .custom-select:focus {
-    border-color: #087bfa;
-    outline: none;
-    box-shadow: 0 0 5px rgba(8, 123, 250, 0.2);
-}
-
-/* Tablet ve mobil uyumluluk */
-@media (max-width: 767px) {
-
-    .trip-form {
-        padding: 25px;
-    }
-
-    .trip-form .row > div {
-        margin-bottom: 15px;
-    }
-
-    .trip-form .form-control,
-    .trip-form .custom-select {
-        height: 60px;
-        font-size: 16px;
-    }
-
-    .trip-form .btn-primary {
-        height: 60px;
-    }
-}
-
-/* Küçük telefonlar */
-@media (max-width: 480px) {
-
-    .trip-form {
-        padding: 20px;
-    }
-
-}
-
-
-
-/* Ana görsel bölümü */
-.hero-section {
-    position: relative;
-    display: flex;
-    width: 100%;
-    align-items: stretch;
-}
-
-/* Sol taraftaki araç fotoğrafı */
-.hero-image {
-    width: 71%;
-}
-
-.hero-image img {
-    width: 100%;
-    height: 650px;
-    object-fit: cover;
-    display: block;
-}
-
-/* Sağ taraftaki mor alan */
-.hero-content {
-    width: 29%;
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
+  font-family: "Poppins", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--text-main);
+  font-weight: 400;
+  font-size: 1rem;
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Poppins", sans-serif;
+  color: #1c2d37;
+  font-weight: 700;
+}
+
+a {
+  transition: 0.3s all ease;
+  text-decoration: none !important;
+}
+
+/* ==========================================================================
+   1. NAVBAR (Carbook + CarRentals + Saf CSS Mobil Menü)
+   ========================================================================== */
+.site-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(10px);
+  padding: 0.9rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-brand-logo {
+  font-size: 1.65rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  color: var(--white) !important;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-brand-logo span {
+  color: var(--accent-green);
+}
+
+.navbar-brand-logo .brand-badge {
+  background: var(--primary-blue);
+  color: var(--white);
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Saf CSS Mobil Hamburger Toggle (JavaScript gerektirmez) */
+.nav-toggle-checkbox {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.nav-menu-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
   margin: 0;
-  padding: 60px 20px;
-  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  background: #f6f5f5;
-  color: #364d59;
+  padding: 0;
 }
-.trip-container {
-  max-width: 1100px;
-  margin: 0 auto;
+
+.nav-menu-list li a {
+  color: rgba(255, 255, 255, 0.85);
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: inline-block;
+  border-radius: 4px;
 }
-/* Form kutusu */
+
+.nav-menu-list li a:hover,
+.nav-menu-list li a.active {
+  color: var(--accent-green);
+}
+
+.nav-menu-list li .btn-nav-cta {
+  background: var(--primary-blue);
+  color: var(--white) !important;
+  padding: 9px 20px;
+  border-radius: 5px;
+  font-weight: 600;
+  margin-left: 10px;
+  box-shadow: 0 4px 12px rgba(7, 121, 228, 0.35);
+}
+
+.nav-menu-list li .btn-nav-cta:hover {
+  background: var(--accent-green);
+  color: #0b192c !important;
+}
+
+@media (max-width: 991.98px) {
+  .nav-toggle-label {
+    display: inline-block;
+  }
+  .nav-menu-wrap {
+    display: none;
+    width: 100%;
+    padding-top: 15px;
+  }
+  .nav-toggle-checkbox:checked ~ .nav-menu-wrap {
+    display: block;
+  }
+  .nav-menu-list {
+    flex-direction: column;
+    align-items: flex-start;
+    background: #162238;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  .nav-menu-list li {
+    width: 100%;
+  }
+  .nav-menu-list li a {
+    display: block;
+    padding: 10px 12px;
+  }
+  .nav-menu-list li .btn-nav-cta {
+    margin-left: 0;
+    margin-top: 8px;
+    text-align: center;
+  }
+}
+.hero-wrap {
+  position: relative;
+  min-height: 760px;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 90px 0 130px 0;
+}
+
+.hero-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(95deg, rgba(11, 22, 44, 0.88) 0%, rgba(11, 22, 44, 0.62) 55%, rgba(11, 22, 44, 0.35) 100%);
+  z-index: 1;
+}
+
+/* Carbook eğimli alt geçiş (ftco-degree-bg) */
+.hero-wrap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -40px;
+  width: 100%;
+  height: 90px;
+  background: var(--bg-soft);
+  transform: skewY(-2.5deg);
+  z-index: 1;
+}
+
+.hero-wrap > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(1, 210, 142, 0.18);
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+}
+
+.hero-intro h1 {
+  color: var(--white);
+  font-size: 3.1rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-intro h1 strong {
+  color: var(--accent-green);
+  font-weight: 900;
+}
+
+.hero-intro p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.1rem;
+  max-width: 640px;
+  margin-bottom: 35px;
+}
+
+/* CarRentals .trip-form Hızlı Arama Barı */
 .trip-form {
-  border-radius: 7px;
-  padding: 40px;
-  background: #fff;
+  border-radius: 10px;
+  padding: 32px 35px;
+  background: var(--white);
   position: relative;
   z-index: 3;
-  box-shadow: 0 15px 30px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+  border-top: 4px solid var(--primary-blue);
 }
-/* Bootstrap row / col-md-3 yerine */
-.trip-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  margin: 0 -15px;
-}
-.trip-col {
-  flex: 0 0 25%;
-  max-width: 25%;
-  padding: 0 15px;
-}
-/* Alanlar */
-.trip-form .form-control {
+
+.trip-form .trip-form-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
   display: block;
-  width: 100%;
-  height: 55px;
-  padding: 0 20px;
-  font-family: inherit;
-  font-size: 1rem;
-  color: #495057;
-  background-color: #fff;
-  border: 1px solid rgba(0, 0, 0, 0.2);
-  border-radius: 4px;
-  outline: none;
-  transition: border-color .2s;
 }
 
+.trip-form label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 6px;
+  display: block;
+}
 
+.trip-form .form-control {
+  height: 52px;
+  background-color: #fff !important;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  padding: 0 16px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  color: #212529;
+  box-shadow: none !important;
+}
+
+.trip-form .form-control:focus {
+  border-color: var(--primary-blue);
+}
+
+.trip-form .btn-search {
+  height: 52px;
+  background: var(--primary-blue);
+  border: 1px solid var(--primary-blue);
+  color: var(--white);
+  font-weight: 700;
+  border-radius: 6px;
+  width: 100%;
+  transition: 0.3s all ease;
+}
+
+.trip-form .btn-search:hover {
+  background: #0560b8;
+  border-color: #0560b8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 767.98px) {
+  .hero-intro h1 {
+    font-size: 2.1rem;
+  }
+  .trip-form {
+    padding: 24px 20px;
+  }
+}
