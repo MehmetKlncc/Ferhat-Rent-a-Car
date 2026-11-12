@@ -34,6 +34,7 @@
         </div>
       </div>
     </div>
+    </header>
 
     <section class="hero-wrap" style="background-image: url('images/hero.jpg');">
     <div class="container">
@@ -45,5 +46,121 @@
             <h1><strong>Hayalinizdeki Aracı Kiralamak</strong><br>Artık Parmaklarınızın Ucunda.</h1>
             <p>Havalimanı VIP karşılama, tam kaskolu son model araçlar ve 7/24 kesintisiz yol yardımı ile Türkiye genelinde güvenli sürüş deneyimi.</p>
           </div>
-  </header>
+
+           <form class="trip-form" action="#filo" method="get">
+            <span class="trip-form-title">&#128663; Hızlı Araç Arama (CarRentals Trip-Form)</span>
+            <div class="row align-items-end">
+              <div class="col-md-3 mb-3 mb-md-0">
+                <label for="car-brand">Araç Markası / Tipi</label>
+                <select name="car-brand" id="car-brand" class="custom-select form-control">
+                  <option value="">Tüm Araçlar (Seçiniz)</option>
+                  <option value="ferrari">Ferrari (Spor / Süper)</option>
+                  <option value="lamborghini">Lamborghini (VIP Süper)</option>
+                  <option value="ford">Ford (Mustang &amp; Ranger)</option>
+                  <option value="toyota">Toyota (Corolla &amp; RAV4)</option>
+                </select>
+              </div>
+              <div class="col-md-3 mb-3 mb-md-0">
+                <label for="pickup-date">Alış Tarihi</label>
+                <input type="date" id="pickup-date" name="pickup-date" class="form-control" value="2026-11-15">
+              </div>
+              <div class="col-md-3 mb-3 mb-md-0">
+                <label for="dropoff-date">İade Tarihi</label>
+                <input type="date" id="dropoff-date" name="dropoff-date" class="form-control" value="2026-11-18">
+              </div>
+              <div class="col-md-3">
+                <button type="submit" class="btn-search">Şimdi Ara &rarr;</button>
+              </div>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ftco-featured-section" id="rezervasyon">
+    <div class="container">
+      <div class="featured-top-card">
+        <div class="row no-gutters">
+
+          <!-- Sol: Carbook Mavi Rezervasyon Formu -->
+          <div class="col-lg-4">
+            <form action="#iletisim" method="get" class="request-form">
+              <h2>Seyahatinizi Planlayın</h2>
+              <div class="form-group">
+                <label class="label">Alış Noktası</label>
+                <input type="text" class="form-control" placeholder="Antalya / İstanbul Havalimanı, Merkez Ofis">
+              </div>
+              <div class="form-group">
+                <label class="label">Teslim Noktası</label>
+                <input type="text" class="form-control" placeholder="Aynı Ofis veya Farklı Şehir Şubesi">
+              </div>
+              <div class="form-row">
+                <div class="form-group col-6">
+                  <label class="label">Alış Tarihi</label>
+                  <input type="date" class="form-control" value="2026-11-15">
+                </div>
+                <div class="form-group col-6">
+                  <label class="label">İade Tarihi</label>
+                  <input type="date" class="form-control" value="2026-11-18">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="label">Alış Saati</label>
+                <input type="time" class="form-control" value="10:00">
+              </div>
+              <div class="form-group mb-0 mt-3">
+                <button type="submit" class="btn-secondary-green">Hemen Araç Kirala</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sağ: Carbook 3 İkonlu Avantaj Özeti + Mağaza Görseli -->
+          <div class="col-lg-8">
+            <div class="services-wrap">
+              <h3 class="heading-section">Kusursuz Araç Kiralamanın En Kolay Yolu</h3>
+              <div class="row mb-4">
+                <div class="col-md-4">
+                  <div class="cb-step-box">
+                    <div class="icon-circle">&#128205;</div>
+                    <h3>1. Teslimat Noktasını Seçin</h3>
+                    <p class="small text-muted mb-0">Havalimanı veya şehir merkezi ofisimizi belirleyin.</p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="cb-step-box">
+                    <div class="icon-circle">&#129309;</div>
+                    <h3>2. En İyi Teklifi Yakalayın</h3>
+                    <p class="small text-muted mb-0">Şeffaf fiyatlar ve sıfır gizli ücret garantisi.</p>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="cb-step-box">
+                    <div class="icon-circle">&#128273;</div>
+                    <h3>3. Anahtarınızı Teslim Alın</h3>
+                    <p class="small text-muted mb-0">Dakikalar içinde sözleşmenizi tamamlayıp yola çıkın.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row align-items-center bg-light p-3 rounded">
+                <div class="col-md-5 mb-3 mb-md-0">
+                  <img src="images/storefront.jpg" alt="Ferhat Rent A Car Ofis" class="img-fluid rounded shadow-sm">
+                </div>
+                <div class="col-md-7">
+                  <h5 class="mb-2">Ferhat Rent A Car Merkez Showroom</h5>
+                  <p class="small text-muted mb-3">Geniş araç parkurumuz ve uzman danışmanlarımızla ofisimizde veya doğrudan uçak kapısında hizmetinizdeyiz.</p>
+                  <a href="#filo" class="btn btn-primary py-2 px-4">Tüm Filoyu İncele</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
 </body>

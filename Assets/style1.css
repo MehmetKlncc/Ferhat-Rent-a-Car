@@ -304,3 +304,381 @@ a {
     padding: 24px 20px;
   }
 }
+
+.ftco-featured-section {
+  background-color: var(--bg-soft);
+  padding: 40px 0 80px 0;
+  position: relative;
+  z-index: 3;
+}
+
+.featured-top-card {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.request-form {
+  background: var(--carbook-blue);
+  padding: 38px 32px;
+  color: var(--white);
+  height: 100%;
+}
+
+.request-form h2 {
+  color: var(--white);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.request-form .label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 6px;
+}
+
+.request-form .form-control {
+  height: 46px;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--white) !important;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.request-form .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.request-form .form-control:focus {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: var(--white);
+}
+
+.request-form .btn-secondary-green {
+  background: var(--accent-green);
+  border: 1px solid var(--accent-green);
+  color: #082032;
+  font-weight: 700;
+  height: 50px;
+  border-radius: 5px;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.request-form .btn-secondary-green:hover {
+  background: #00b87c;
+  color: var(--white);
+}
+
+.services-wrap {
+  padding: 45px 40px;
+  background: var(--white);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.services-wrap .heading-section {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.cb-step-box {
+  text-align: center;
+  padding: 15px 10px;
+}
+
+.cb-step-box .icon-circle {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  border: 2px solid rgba(16, 137, 255, 0.2);
+  background: rgba(16, 137, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px auto;
+  font-size: 2rem;
+  color: var(--carbook-blue);
+  transition: 0.3s ease;
+}
+
+.cb-step-box:hover .icon-circle {
+  background: var(--carbook-blue);
+  color: var(--white);
+  transform: translateY(-5px);
+}
+
+.cb-step-box h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.site-section {
+  padding: 80px 0;
+}
+
+.section-heading-wrap .subheading {
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 6px;
+  color: var(--primary-blue);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading-wrap h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+/* CarRentals .step kutuları */
+.step {
+  position: relative;
+  padding-top: 20px;
+  height: 100%;
+}
+
+.step > .bg-number {
+  font-size: 95px;
+  color: rgba(7, 121, 228, 0.12);
+  font-weight: 900;
+  top: -15px;
+  left: 10px;
+  position: absolute;
+  line-height: 1;
+  z-index: 1;
+  user-select: none;
+}
+
+.step .step-inner {
+  position: relative;
+  z-index: 2;
+  padding: 38px 32px;
+  box-shadow: 0 15px 30px 0 rgba(0, 0, 0, 0.08);
+  background: var(--white);
+  border-radius: 10px;
+  border-bottom: 4px solid var(--primary-blue);
+  height: 100%;
+  transition: 0.3s ease;
+}
+
+.step .step-inner:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px 0 rgba(7, 121, 228, 0.15);
+}
+
+.step .step-inner .number {
+  font-weight: 900;
+  font-size: 1.1rem;
+  color: var(--primary-blue);
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.step .step-inner h3 {
+  font-size: 1.3rem;
+  color: #000;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.step .step-inner p {
+  color: var(--text-muted);
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.bg-light-section {
+  background-color: var(--bg-soft);
+}
+
+.listing-card {
+  padding: 22px;
+  margin-bottom: 35px;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+  transition: 0.3s all ease;
+  height: calc(100% - 35px);
+  display: flex;
+  flex-direction: column;
+}
+
+.listing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.12);
+}
+
+.listing-card .listing-img {
+  width: 100%;
+  margin-top: -36px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.listing-card .listing-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.listing-card:hover .listing-img img {
+  transform: scale(1.06);
+}
+
+.listing-card .category-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(15, 23, 42, 0.85);
+  color: var(--accent-green);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.listing-card .plate-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: var(--white);
+  color: #111;
+  font-weight: 800;
+  font-size: 0.72rem;
+  padding: 2px 8px 2px 20px;
+  border-radius: 3px;
+  border: 1.5px solid #222;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.listing-card .plate-badge::before {
+  content: "TR";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 15px;
+  background: #003399;
+  color: #fff;
+  font-size: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.listing-card .listing-contents {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.listing-card .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.listing-card h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.listing-card .rent-price {
+  text-align: right;
+}
+
+.listing-card .rent-price strong {
+  color: var(--primary-blue);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.listing-card .rent-price span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.listing-features {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  margin-bottom: 14px;
+  border-top: 1px solid #eef1f5;
+  border-bottom: 1px solid #eef1f5;
+  font-size: 0.85rem;
+}
+
+.listing-feature .caption {
+  color: #212529;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.listing-feature .number {
+  color: var(--text-muted);
+}
+
+.listing-card p.desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.listing-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.listing-actions .btn {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.btn-rent-primary {
+  background: var(--primary-blue);
+  color: var(--white);
+  border: 1px solid var(--primary-blue);
+}
+
+.btn-rent-primary:hover {
+  background: #0560b8;
+  color: var(--white);
+}
+
+.btn-rent-secondary {
+  background: var(--accent-green);
+  color: #0b192c;
+  border: 1px solid var(--accent-green);
+}
+
+.btn-rent-secondary:hover {
+  background: #00b379;
+  color: var(--white);
+}
