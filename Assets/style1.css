@@ -39,9 +39,6 @@ a {
   text-decoration: none !important;
 }
 
-/* ==========================================================================
-   1. NAVBAR (Carbook + CarRentals + Saf CSS Mobil Menü)
-   ========================================================================== */
 .site-navbar {
   position: sticky;
   top: 0;
@@ -78,7 +75,7 @@ a {
   letter-spacing: 1px;
 }
 
-/* Saf CSS Mobil Hamburger Toggle (JavaScript gerektirmez) */
+
 .nav-toggle-checkbox {
   display: none;
 }
@@ -183,7 +180,7 @@ a {
   z-index: 1;
 }
 
-/* Carbook eğimli alt geçiş (ftco-degree-bg) */
+
 .hero-wrap::after {
   content: "";
   position: absolute;
@@ -235,7 +232,7 @@ a {
   margin-bottom: 35px;
 }
 
-/* CarRentals .trip-form Hızlı Arama Barı */
+
 .trip-form {
   border-radius: 10px;
   padding: 32px 35px;
