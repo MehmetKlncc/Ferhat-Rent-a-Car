@@ -297,3 +297,179 @@ a {
 .sea-karadeniz { top: 8%; left: 46%; }
 .sea-ege { top: 55%; left: 6%; }
 .sea-akdeniz { bottom: 7%; left: 32%; }
+
+.turkey-svg-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.turkey-land-path {
+  fill: rgba(7, 121, 228, 0.22);
+  stroke: #1089ff;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 8px 18px rgba(7, 121, 228, 0.35));
+  transition: fill 0.3s ease;
+}
+
+.turkey-route-line {
+  fill: none;
+  stroke: rgba(1, 210, 142, 0.38);
+  stroke-width: 1.6;
+  stroke-dasharray: 6 5;
+}
+
+/* Şehir Pinleri (Saf CSS Hover + Focus + Aktif Gösterim) */
+.city-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  cursor: pointer;
+  outline: none;
+}
+
+.city-pin:hover,
+.city-pin:focus {
+  z-index: 30;
+}
+
+/* Nabız (Pulse) Halkası */
+.pin-pulse {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(1, 210, 142, 0.32);
+  animation: mapPulse 2.2s infinite ease-out;
+  pointer-events: none;
+}
+
+.city-pin.hub-main .pin-pulse {
+  background: rgba(242, 35, 36, 0.38);
+  width: 52px;
+  height: 52px;
+}
+
+.pin-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--primary-blue);
+  color: var(--white);
+  border: 2px solid var(--white);
+  border-radius: 50px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.city-pin.hub-main .pin-badge {
+  background: var(--cta-red);
+  padding: 5px 12px;
+  font-size: 0.84rem;
+}
+
+.city-pin.hub-green .pin-badge {
+  background: var(--accent-green);
+  color: #062218;
+  border-color: #ffffff;
+}
+
+.city-pin:hover .pin-badge,
+.city-pin:focus .pin-badge {
+  transform: scale(1.12);
+  background: var(--accent-green);
+  color: #062218;
+}
+
+/* Şehir İsmi Etiketi (Pin Altında) */
+.pin-city-name {
+  display: block;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--white);
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+  margin-top: 3px;
+  white-space: nowrap;
+}
+
+.pin-tooltip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  width: 235px;
+  background: var(--white);
+  color: var(--text-main);
+  border-radius: 10px;
+  padding: 14px 15px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+  border-top: 4px solid var(--primary-blue);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all 0.25s ease;
+  text-align: left;
+}
+
+.pin-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 8px;
+  border-style: solid;
+  border-color: var(--white) transparent transparent transparent;
+}
+
+.city-pin:hover .pin-tooltip,
+.city-pin:focus .pin-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+.pin-tooltip h6 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pin-tooltip .car-count-pill {
+  background: rgba(1, 210, 142, 0.2);
+  color: #046c49;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 50px;
+  font-weight: 800;
+}
+
+.pin-tooltip p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.pin-tooltip .tooltip-phone {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  display: block;
+}
