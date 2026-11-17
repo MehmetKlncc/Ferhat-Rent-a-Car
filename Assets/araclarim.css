@@ -573,3 +573,103 @@ a {
   background: rgba(242, 35, 36, 0.12);
   color: var(--cta-red);
 }
+
+.fleet-progress-wrap {
+  margin-bottom: 15px;
+}
+
+.fleet-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+.fleet-progress-bar {
+  height: 7px;
+  background: #e9eef5;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.fleet-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-blue), var(--accent-green));
+  border-radius: 50px;
+}
+
+/* Kategori Dağılım Etiketleri */
+.branch-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.branch-tag {
+  background: var(--bg-soft);
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 4px;
+}
+
+.branch-contact-list {
+  list-style: none;
+  padding: 12px 0 0 0;
+  margin: auto 0 16px 0;
+  border-top: 1px solid #eef1f5;
+  font-size: 0.86rem;
+}
+
+.branch-contact-list li {
+  margin-bottom: 6px;
+  color: var(--text-main);
+}
+
+.branch-contact-list li strong {
+  color: #0f172a;
+}
+
+/* 4. Şehir Karşılaştırma Tablosu (Carbook .car-list Uyarlaması) */
+.fleet-table-card {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.fleet-table thead th {
+  background: #0f172a;
+  color: var(--white);
+  border: none;
+  padding: 16px 18px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.fleet-table tbody td {
+  padding: 15px 18px;
+  vertical-align: middle;
+  font-size: 0.92rem;
+  border-top: 1px solid #eef1f5;
+}
+
+.fleet-table tbody tr:hover {
+  background-color: rgba(7, 121, 228, 0.04);
+}
+
+.status-pill-active {
+  background: rgba(1, 210, 142, 0.16);
+  color: #046c49;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 50px;
+  display: inline-block;
+}
