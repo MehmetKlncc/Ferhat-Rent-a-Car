@@ -473,3 +473,30 @@ a {
   color: var(--primary-blue);
   display: block;
 }
+
+.map-footer-bar {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.map-stat-pill {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 10px 18px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-stat-pill strong {
+  font-size: 1.35rem;
+  color: var(--accent-green);
+  font-weight: 800;
+}
