@@ -61,6 +61,36 @@
             <span class="legend-item"><span class="legend-dot blue"></span> Şehir &amp; Turizm Şubesi (10-24 Araç)</span>
           </div>
         </div>
+        <div class="turkey-map-canvas">
+          <span class="sea-label sea-karadeniz">KARADENİZ</span>
+          <span class="sea-label sea-ege">EGE DENİZİ</span>
+          <span class="sea-label sea-akdeniz">AKDENİZ</span>
+
+          <svg class="turkey-svg-bg" viewBox="0 0 1000 440" preserveAspectRatio="none" aria-label="Türkiye Haritası">
+            <!-- Trakya Parçası -->
+            <path class="turkey-land-path" d="M 48,72 L 108,52 L 156,74 L 178,102 L 146,125 L 102,138 L 62,132 Z" />
+            <!-- Anadolu Ana Kıta Silüeti -->
+            <path class="turkey-land-path" d="M 182,112 L 245,98 L 320,92 L 415,68 L 495,65 L 575,85 L 665,92 L 755,75 L 850,70 L 930,95 L 955,155 L 942,235 L 915,295 L 835,310 L 740,318 L 645,326 L 560,338 L 535,382 L 490,342 L 415,355 L 345,375 L 265,365 L 195,358 L 122,332 L 78,285 L 65,220 L 82,168 L 138,142 Z" />
+
+            <!-- Şubeler Arası Transfer Ağı Çizgileri -->
+            <polyline class="turkey-route-line" points="168,102 195,168 102,258 140,335 288,352 490,330 585,334 690,262" />
+            <polyline class="turkey-route-line" points="168,102 355,178 468,225 288,352" />
+            <polyline class="turkey-route-line" points="355,178 545,105 735,112 835,155" />
+            <polyline class="turkey-route-line" points="355,178 395,282 288,352" />
+          </svg>
+
+          <!-- 1. İSTANBUL-->
+          <div class="city-pin hub-main" style="left: 16.8%; top: 23%;" tabindex="0">
+            <span class="pin-pulse"></span>
+            <span class="pin-badge">&#128663; 68 Araç</span>
+            <span class="pin-city-name">İstanbul</span>
+            <div class="pin-tooltip">
+              <h6>34 İstanbul <span class="car-count-pill">68 Araç</span></h6>
+              <p>İstanbul Havalimanı (IST) &amp; Sabiha Gökçen (SAW) VIP Şubesi</p>
+              <small class="d-block text-muted mb-1">Ferrari, Lamborghini, Mustang, SUV, Sedan</small>
+              <span class="tooltip-phone">&#128222; 0212 555 34 01</span>
+            </div>
+          </div>
 
 
 

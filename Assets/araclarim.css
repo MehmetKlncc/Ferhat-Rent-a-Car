@@ -211,3 +211,89 @@ a {
   position: relative;
   z-index: 3;
 }
+.turkey-map-card {
+  background: linear-gradient(145deg, #0b162c 0%, #152544 60%, #1a1147 100%);
+  border-radius: 16px;
+  padding: 35px 35px 30px 35px;
+  box-shadow: 0 22px 50px rgba(11, 22, 44, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  position: relative;
+}
+
+.map-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.map-card-header h3 {
+  color: var(--white);
+  font-size: 1.45rem;
+  margin-bottom: 4px;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 0.84rem;
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-dot.green {
+  background: var(--accent-green);
+  box-shadow: 0 0 10px var(--accent-green);
+}
+
+.legend-dot.blue {
+  background: var(--carbook-blue);
+  box-shadow: 0 0 10px var(--carbook-blue);
+}
+
+.legend-dot.red {
+  background: var(--cta-red);
+  box-shadow: 0 0 10px var(--cta-red);
+}
+
+.turkey-map-canvas {
+  position: relative;
+  width: 100%;
+  padding-bottom: 44%;
+  min-height: 360px;
+  background: radial-gradient(circle at 50% 50%, rgba(16, 137, 255, 0.16) 0%, rgba(11, 22, 44, 0.4) 75%);
+  border-radius: 12px;
+  border: 1px solid rgba(16, 137, 255, 0.22);
+  overflow: visible;
+}
+
+.sea-label {
+  position: absolute;
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(16, 137, 255, 0.45);
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+
+.sea-karadeniz { top: 8%; left: 46%; }
+.sea-ege { top: 55%; left: 6%; }
+.sea-akdeniz { bottom: 7%; left: 32%; }
